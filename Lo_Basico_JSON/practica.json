@@ -1,0 +1,8 @@
+{"Nombre": "Juan", 
+"contraseña":"Juan1234", 
+"dirección": {
+    "calle": "Libertad, 8", 
+    "ciudad": "Alcázar de San Juan"
+}, 
+"pais": "España", "edad": 20
+}

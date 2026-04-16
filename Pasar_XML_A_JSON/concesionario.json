@@ -1,0 +1,12 @@
+{
+    "codigo": "C001",
+    "datos_propietario":{
+        "id": "1",
+        "nombre": "Andrés Gutiérrez González",
+        "direccion": "Alcázar de San Juan"
+    },
+    "distribuidor_de":["Renault", "Seat", "Kia"],
+    "vehículos":[{"marca": "Seat","modelo": "Ibiza","combustible": "Gasolina","precio": 14000},
+                {"marca": "Renault","modelo": "Clio","combustible": "diesel","precio": 17000},
+                {"marca": "kia","modelo": "Rio","combustible": "hibrido","precio": 24000}]
+}

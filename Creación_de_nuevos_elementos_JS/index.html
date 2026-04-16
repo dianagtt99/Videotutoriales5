@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creación de nuevos Elementos en JS</title>
+    <style>
+        div{ border: 1px;}
+    </style>
+</head>
+<body>
+    <h1>Jugadores del Real Madrid</h1>
+    <div id="contenedor">
+
+    </div>
+    <script>
+        let jugadores = [
+            {
+                nombre: "MBappé",
+                edad: 28,
+                ficha: 20000000
+            },
+            {
+                nombre: "Valverde",
+                edad: 35,
+                ficha: 15000000
+            },
+            {
+                nombre: "Carvajal",
+                edad: 40,
+                ficha: 10000000
+            },
+            {
+                nombre: "Vinicius",
+                edad: 42,
+                ficha: 8000000
+            }
+        ];
+
+        
+
+        for(let i = 0; i < jugadores.length; i++){
+            let jugador = jugadores[i];
+            let nombreJugador = jugador.nombre;
+            let edadJugador = jugador.edad;
+            let fichaJugador = jugador.ficha;
+            let nuevaTarjeta= document.createElement("div");
+            let tituloJugador = document.createElement("h1");
+            tituloJugador.innerHTML = nombreJugador;
+            nuevaTarjeta.appendChild(tituloJugador);
+            document.getElementById("contenedor").appendChild(nuevaTarjeta);}
+    </script>
+    
+</body>
+</html>
